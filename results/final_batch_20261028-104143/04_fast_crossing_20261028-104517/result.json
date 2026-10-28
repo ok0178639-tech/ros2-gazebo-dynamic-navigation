@@ -1,0 +1,43 @@
+{
+  "case_id": "04_fast_crossing",
+  "success": true,
+  "navigation_success": true,
+  "collision_free": true,
+  "status": "SUCCEEDED",
+  "error_code": 0,
+  "error_message": "",
+  "start": [
+    -4.0,
+    0.0,
+    0.0
+  ],
+  "goal": [
+    4.0,
+    0.0,
+    0.0
+  ],
+  "navigation_duration_sec": 38.983,
+  "wall_duration_sec": 44.36,
+  "path_length_m": 7.7515,
+  "min_scan_m": 0.2621,
+  "min_robot_obstacle_distance_m": 0.1144,
+  "odom_samples": 2083,
+  "amcl_samples": 11,
+  "scan_samples": 209,
+  "stop_samples": 0,
+  "robot_contact_samples": 0,
+  "first_contact_wall_time_sec": null,
+  "max_contact_depth_m": 0.0,
+  "contact_pairs": [],
+  "goal_rejections_before_acceptance": 0,
+  "localization_mode": "known_start_plus_gazebo_odom",
+  "final_odom_relative_xy": [
+    7.7515,
+    0.0049
+  ],
+  "final_localized_xy": [
+    3.7515,
+    0.0049
+  ],
+  "final_goal_distance_m": 0.2486
+}

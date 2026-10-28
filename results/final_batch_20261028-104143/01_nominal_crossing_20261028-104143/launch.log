@@ -1,0 +1,534 @@
+[INFO] [launch]: All log files can be found below /home/xxingxxing/.ros/log/2026-10-28-10-41-46-404081-LAPTOP-CBFE7JJF-424
+[INFO] [launch]: Default logging verbosity is set to INFO
+urdf_file_name : turtlebot3_burger.urdf
+[INFO] [gazebo-1]: process started with pid [429]
+[INFO] [robot_state_publisher-2]: process started with pid [430]
+[INFO] [static_transform_publisher-3]: process started with pid [432]
+[INFO] [create-4]: process started with pid [433]
+[INFO] [parameter_bridge-5]: process started with pid [434]
+[INFO] [parameter_bridge-6]: process started with pid [435]
+[INFO] [parameter_bridge-7]: process started with pid [436]
+[INFO] [moving_obstacle-8]: process started with pid [437]
+[INFO] [map_server-9]: process started with pid [438]
+[INFO] [amcl-10]: process started with pid [439]
+[INFO] [lifecycle_manager-11]: process started with pid [440]
+[INFO] [controller_server-12]: process started with pid [441]
+[INFO] [smoother_server-13]: process started with pid [442]
+[INFO] [planner_server-14]: process started with pid [443]
+[INFO] [route_server-15]: process started with pid [444]
+[INFO] [behavior_server-16]: process started with pid [445]
+[INFO] [bt_navigator-17]: process started with pid [446]
+[INFO] [waypoint_follower-18]: process started with pid [447]
+[INFO] [velocity_smoother-19]: process started with pid [448]
+[INFO] [collision_monitor-20]: process started with pid [449]
+[INFO] [opennav_docking-21]: process started with pid [450]
+[INFO] [lifecycle_manager-22]: process started with pid [451]
+[static_transform_publisher-3] [INFO] [1793155307.427244471] [ground_truth_localizer]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('-4.000000', '0.000000', '0.000000')
+[static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-3] from 'map' to 'odom'
+[lifecycle_manager-11] [INFO] [1793155307.428064597] [lifecycle_manager_localization]: Creating
+[lifecycle_manager-22] [INFO] [1793155307.429130606] [lifecycle_manager_navigation]: Creating
+[velocity_smoother-19] [INFO] [1793155307.430938598] [velocity_smoother]: 
+[velocity_smoother-19] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-19] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-19] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[robot_state_publisher-2] [INFO] [1793155307.437827976] [robot_state_publisher]: Robot initialized
+[lifecycle_manager-22] [INFO] [1793155307.438198676] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[lifecycle_manager-11] [INFO] [1793155307.438322204] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[controller_server-12] [INFO] [1793155307.506706622] [controller_server]: 
+[controller_server-12] 	controller_server lifecycle node launched. 
+[controller_server-12] 	Waiting on external lifecycle transitions to activate
+[controller_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[collision_monitor-20] [INFO] [1793155307.516905685] [collision_monitor]: 
+[collision_monitor-20] 	collision_monitor lifecycle node launched. 
+[collision_monitor-20] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-20] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[opennav_docking-21] [INFO] [1793155307.518289479] [docking_server]: 
+[opennav_docking-21] 	docking_server lifecycle node launched. 
+[opennav_docking-21] 	Waiting on external lifecycle transitions to activate
+[opennav_docking-21] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[opennav_docking-21] [INFO] [1793155307.518442042] [docking_server]: Creating docking_server
+[behavior_server-16] [INFO] [1793155307.518935759] [behavior_server]: 
+[behavior_server-16] 	behavior_server lifecycle node launched. 
+[behavior_server-16] 	Waiting on external lifecycle transitions to activate
+[behavior_server-16] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-18] [INFO] [1793155307.520267370] [waypoint_follower]: 
+[waypoint_follower-18] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-18] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-18] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-18] [INFO] [1793155307.522893434] [waypoint_follower]: Creating
+[controller_server-12] [INFO] [1793155307.531783126] [controller_server]: Creating controller server
+[create-4] [INFO] [1793155307.555451820] [spawn_turtlebot3]: Requesting list of world names.
+[smoother_server-13] [INFO] [1793155307.558092836] [smoother_server]: 
+[smoother_server-13] 	smoother_server lifecycle node launched. 
+[smoother_server-13] 	Waiting on external lifecycle transitions to activate
+[smoother_server-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-13] [INFO] [1793155307.561086963] [smoother_server]: Creating smoother server
+[parameter_bridge-7] [INFO] [1793155307.563129781] [contact_bridge]: Creating GZ->ROS Bridge: [/moving_obstacle/contacts (gz.msgs.Contacts) -> /moving_obstacle/contacts (ros_gz_interfaces/msg/Contacts)] (Lazy 0)
+[amcl-10] [INFO] [1793155307.565124461] [amcl]: 
+[amcl-10] 	amcl lifecycle node launched. 
+[amcl-10] 	Waiting on external lifecycle transitions to activate
+[amcl-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-10] [INFO] [1793155307.568307492] [amcl]: Creating
+[planner_server-14] [INFO] [1793155307.582724154] [planner_server]: 
+[planner_server-14] 	planner_server lifecycle node launched. 
+[planner_server-14] 	Waiting on external lifecycle transitions to activate
+[planner_server-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-14] [INFO] [1793155307.584912625] [planner_server]: Creating
+[map_server-9] [INFO] [1793155307.589186210] [map_server]: 
+[map_server-9] 	map_server lifecycle node launched. 
+[map_server-9] 	Waiting on external lifecycle transitions to activate
+[map_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-9] [INFO] [1793155307.589346271] [map_server]: Creating
+[bt_navigator-17] [INFO] [1793155307.609223738] [bt_navigator]: 
+[bt_navigator-17] 	bt_navigator lifecycle node launched. 
+[bt_navigator-17] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-17] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-17] [INFO] [1793155307.610556347] [bt_navigator]: Creating
+[parameter_bridge-6] [INFO] [1793155307.623608714] [set_pose_bridge]: Creating ROS->GZ service bridge [/world/trace_indoor/set_pose (ros_gz_interfaces/srv/SetEntityPose -> /)]
+[controller_server-12] [INFO] [1793155307.627601136] [local_costmap.local_costmap]: 
+[controller_server-12] 	local_costmap lifecycle node launched. 
+[controller_server-12] 	Waiting on external lifecycle transitions to activate
+[controller_server-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[route_server-15] [INFO] [1793155307.628225188] [route_server]: 
+[route_server-15] 	route_server lifecycle node launched. 
+[route_server-15] 	Waiting on external lifecycle transitions to activate
+[route_server-15] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-12] [INFO] [1793155307.631679589] [local_costmap.local_costmap]: Creating Costmap
+[planner_server-14] [INFO] [1793155307.655580779] [global_costmap.global_costmap]: 
+[planner_server-14] 	global_costmap lifecycle node launched. 
+[planner_server-14] 	Waiting on external lifecycle transitions to activate
+[planner_server-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-14] [INFO] [1793155307.656611037] [global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-11] [INFO] [1793155307.703166406] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-11] [INFO] [1793155307.703372936] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[map_server-9] [INFO] [1793155307.703891609] [map_server]: Configuring
+[map_server-9] [INFO] [1793155307.703988930] [map_io]: Loading yaml file: /home/xxingxxing/ros2_gazebo_dynamic_navigation_01/trace_dynamic_nav_ws/src/trace_dynamic_nav/maps/indoor_map.yaml
+[map_server-9] [INFO] [1793155307.706333136] [map_io]: resolution: 0.05
+[map_server-9] [INFO] [1793155307.706378058] [map_io]: origin[0]: -6
+[map_server-9] [INFO] [1793155307.706519644] [map_io]: origin[1]: -4
+[map_server-9] [INFO] [1793155307.707261961] [map_io]: origin[2]: 0
+[map_server-9] [INFO] [1793155307.707480661] [map_io]: free_thresh: 0.196
+[map_server-9] [INFO] [1793155307.707501552] [map_io]: occupied_thresh: 0.65
+[map_server-9] [INFO] [1793155307.707512632] [map_io]: mode: trinary
+[map_server-9] [INFO] [1793155307.707519143] [map_io]: negate: 0
+[map_server-9] [INFO] [1793155307.710286387] [map_io]: Loading image_file: /home/xxingxxing/ros2_gazebo_dynamic_navigation_01/trace_dynamic_nav_ws/src/trace_dynamic_nav/maps/indoor_map.pgm
+[map_server-9] [INFO] [1793155307.712507227] [map_io]: Read map /home/xxingxxing/ros2_gazebo_dynamic_navigation_01/trace_dynamic_nav_ws/src/trace_dynamic_nav/maps/indoor_map.pgm: 240 X 160 map @ 0.05 m/cell
+[lifecycle_manager-11] [INFO] [1793155307.727921495] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[amcl-10] [INFO] [1793155307.728457730] [amcl]: Configuring
+[amcl-10] [INFO] [1793155307.728575733] [amcl]: initTransforms
+[lifecycle_manager-22] [INFO] [1793155307.743779218] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[amcl-10] [INFO] [1793155307.743944401] [amcl]: initPubSub
+[lifecycle_manager-22] [INFO] [1793155307.743953132] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-12] [INFO] [1793155307.744524992] [controller_server]: Configuring controller interface
+[controller_server-12] [INFO] [1793155307.744550922] [controller_server]: getting progress checker plugins..
+[controller_server-12] [INFO] [1793155307.745150202] [controller_server]: getting goal checker plugins..
+[controller_server-12] [INFO] [1793155307.746190160] [controller_server]: Controller frequency set to 15.0000Hz
+[controller_server-12] [INFO] [1793155307.746334198] [local_costmap.local_costmap]: Configuring
+[amcl-10] [INFO] [1793155307.763506466] [amcl]: Subscribed to map topic.
+[controller_server-12] [INFO] [1793155307.765920206] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[lifecycle_manager-11] [INFO] [1793155307.771915173] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[map_server-9] [INFO] [1793155307.772306317] [map_server]: Activating
+[map_server-9] [INFO] [1793155307.772629183] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-10] [INFO] [1793155307.772925762] [amcl]: Received a 240 X 160 map @ 0.050 m/pix
+[controller_server-12] [INFO] [1793155307.779928598] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-12] [INFO] [1793155307.797819607] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[controller_server-12] [INFO] [1793155307.797858871] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-12] [INFO] [1793155307.800335095] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-12] [INFO] [1793155307.833719484] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-12] [INFO] [1793155307.834336323] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-12] [INFO] [1793155307.835693384] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-12] [INFO] [1793155307.836805721] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-12] [INFO] [1793155307.845717827] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-12] [INFO] [1793155307.848275318] [controller_server]: Setting transform_tolerance to 0.200000
+[controller_server-12] [INFO] [1793155307.879817575] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[controller_server-12] [INFO] [1793155307.881322003] [controller_server]: Critic plugin initialized
+[controller_server-12] [INFO] [1793155307.881648231] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[lifecycle_manager-11] [INFO] [1793155307.882832650] [lifecycle_manager_localization]: Server map_server connected with bond.
+[lifecycle_manager-11] [INFO] [1793155307.882874411] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[controller_server-12] [INFO] [1793155307.882921213] [controller_server]: Critic plugin initialized
+[controller_server-12] [INFO] [1793155307.883261281] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-12] [INFO] [1793155307.883571759] [controller_server]: Critic plugin initialized
+[controller_server-12] [INFO] [1793155307.883982654] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[amcl-10] [INFO] [1793155307.884762970] [amcl]: Activating
+[amcl-10] [INFO] [1793155307.884815163] [amcl]: Creating bond (amcl) to lifecycle manager.
+[controller_server-12] [INFO] [1793155307.885077074] [controller_server]: Critic plugin initialized
+[controller_server-12] [INFO] [1793155307.885853230] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-12] [INFO] [1793155307.887868244] [controller_server]: Critic plugin initialized
+[controller_server-12] [INFO] [1793155307.888391945] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-12] [INFO] [1793155307.889599554] [controller_server]: Critic plugin initialized
+[controller_server-12] [INFO] [1793155307.890077438] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-12] [INFO] [1793155307.890792429] [controller_server]: Critic plugin initialized
+[controller_server-12] [INFO] [1793155307.891734239] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-22] [INFO] [1793155307.908364230] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-13] [INFO] [1793155307.908746901] [smoother_server]: Configuring smoother server
+[smoother_server-13] [INFO] [1793155307.926868217] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-13] [INFO] [1793155307.928514409] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-22] [INFO] [1793155307.937961168] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-14] [INFO] [1793155307.938470365] [planner_server]: Configuring
+[planner_server-14] [INFO] [1793155307.938509150] [global_costmap.global_costmap]: Configuring
+[planner_server-14] [INFO] [1793155307.951153550] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-14] [INFO] [1793155307.956198457] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-14] [INFO] [1793155307.959058558] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-14] [INFO] [1793155307.959108411] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-14] [INFO] [1793155307.960499927] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[lifecycle_manager-11] [INFO] [1793155307.992544991] [lifecycle_manager_localization]: Server amcl connected with bond.
+[lifecycle_manager-11] [INFO] [1793155307.992600929] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-11] [INFO] [1793155307.992609390] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[planner_server-14] [INFO] [1793155307.994329925] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 240 X 160 at 0.050000 m/pix
+[planner_server-14] [INFO] [1793155307.995841899] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-14] [INFO] [1793155307.995934703] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-14] [INFO] [1793155307.997325314] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-22] [INFO] [1793155308.014744805] [lifecycle_manager_navigation]: [34m[1mConfiguring route_server[0m[0m
+[route_server-15] [INFO] [1793155308.015229435] [route_server]: Configuring
+[route_server-15] [INFO] [1793155308.066038541] [route_server]: Created GraphFileLoader GeoJsonGraphFileLoader of type nav2_route::GeoJsonGraphFileLoader
+[route_server-15] [INFO] [1793155308.066176101] [route_server]: Configuring geojson graph file loader
+[route_server-15] [INFO] [1793155308.066242550] [route_server]: No graph file provided to load yet.
+[route_server-15] [INFO] [1793155308.072234328] [route_server]: Created edge cost function plugin DistanceScorer of type nav2_route::DistanceScorer
+[route_server-15] [INFO] [1793155308.072292016] [route_server]: Configuring distance scorer.
+[route_server-15] [INFO] [1793155308.073042041] [route_server]: Created edge cost function plugin DynamicEdgesScorer of type nav2_route::DynamicEdgesScorer
+[route_server-15] [INFO] [1793155308.073084345] [route_server]: Configuring adjust edges scorer.
+[route_server-15] [INFO] [1793155308.079509572] [route_server]: Created route operation AdjustSpeedLimit of type nav2_route::AdjustSpeedLimit
+[route_server-15] [INFO] [1793155308.079555670] [route_server]: Configuring Adjust speed limit operation.
+[route_server-15] [INFO] [1793155308.081876492] [route_server]: Created route operation ReroutingService of type nav2_route::ReroutingService
+[route_server-15] [INFO] [1793155308.081912987] [route_server]: Configuring Rerouting service operation.
+[lifecycle_manager-22] [INFO] [1793155308.088717716] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-16] [INFO] [1793155308.089139380] [behavior_server]: Configuring
+[behavior_server-16] [INFO] [1793155308.098241715] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-16] [INFO] [1793155308.101122919] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-16] [INFO] [1793155308.103939596] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-16] [INFO] [1793155308.106619015] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-16] [INFO] [1793155308.109003406] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[behavior_server-16] [INFO] [1793155308.126455546] [behavior_server]: Configuring spin
+[behavior_server-16] [INFO] [1793155308.141708787] [behavior_server]: Configuring backup
+[behavior_server-16] [INFO] [1793155308.150880723] [behavior_server]: Configuring drive_on_heading
+[behavior_server-16] [INFO] [1793155308.160844732] [behavior_server]: Configuring wait
+[behavior_server-16] [INFO] [1793155308.169672893] [behavior_server]: Configuring assisted_teleop
+[lifecycle_manager-22] [INFO] [1793155308.184676322] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-19] [INFO] [1793155308.185263754] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-22] [INFO] [1793155308.198875561] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-20] [INFO] [1793155308.199451705] [collision_monitor]: Configuring
+[collision_monitor-20] [INFO] [1793155308.211631765] [collision_monitor]: [scan]: Creating Scan
+[collision_monitor-20] [INFO] [1793155308.217517465] [collision_monitor]: [PolygonStop]: Creating Polygon
+[collision_monitor-20] [INFO] [1793155308.217574937] [collision_monitor]: [PolygonStop]: Creating Circle
+[collision_monitor-20] [INFO] [1793155308.223147482] [collision_monitor]: [PolygonSlow]: Creating Polygon
+[collision_monitor-20] [INFO] [1793155308.227678735] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[collision_monitor-20] [INFO] [1793155308.228125028] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[collision_monitor-20] [INFO] [1793155308.230474830] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on /local_costmap/published_footprint topic
+[lifecycle_manager-22] [INFO] [1793155308.259021419] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-17] [INFO] [1793155308.259556103] [bt_navigator]: Configuring
+[bt_navigator-17] [INFO] [1793155308.271298549] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-17] [WARN] [1793155308.280380796] [bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-17] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[create-4] [INFO] [1793155308.336929824] [spawn_turtlebot3]: Entity creation successful.
+[moving_obstacle-8] [INFO] [1793155308.378162340] [moving_obstacle]: Configured entity=moving_obstacle enabled=True period=6.000s delay=4.000s
+[INFO] [create-4]: process has finished cleanly [pid 433]
+[bt_navigator-17] [INFO] [1793155308.472162352] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[lifecycle_manager-22] [INFO] [1793155308.531286131] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-18] [INFO] [1793155308.531870487] [waypoint_follower]: Configuring
+[waypoint_follower-18] [INFO] [1793155308.575274101] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-22] [INFO] [1793155308.576744295] [lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[opennav_docking-21] [INFO] [1793155308.577397271] [docking_server]: Configuring docking_server
+[opennav_docking-21] [INFO] [1793155308.577465654] [docking_server]: Controller frequency set to 50.0000Hz
+[parameter_bridge-5] [INFO] [1793155308.612972766] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [clock (gz.msgs.Clock) -> clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1793155308.618495958] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [joint_states (gz.msgs.Model) -> joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1793155308.624699160] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [odom (gz.msgs.Odometry) -> odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[opennav_docking-21] [INFO] [1793155308.625381069] [docking_server]: Created charging dock plugin nova_carter_dock of type opennav_docking::SimpleChargingDock
+[parameter_bridge-5] [INFO] [1793155308.631859802] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [tf (gz.msgs.Pose_V) -> tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1793155308.638211299] [turtlebot3_bridge]: Creating ROS->GZ Bridge: [cmd_vel (geometry_msgs/msg/TwistStamped) -> cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[opennav_docking-21] [INFO] [1793155308.638265732] [docking_server]: Loading docks from parameter file.
+[opennav_docking-21] [INFO] [1793155308.641343661] [docking_server]: Docking Server has 1 dock types and 3 dock instances available.
+[parameter_bridge-5] [INFO] [1793155308.642052545] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [imu (gz.msgs.IMU) -> imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-5] [INFO] [1793155308.645021020] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [scan (gz.msgs.LaserScan) -> scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[lifecycle_manager-22] [INFO] [1793155308.645612888] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-12] [INFO] [1793155308.646244594] [controller_server]: Activating
+[controller_server-12] [INFO] [1793155308.646554971] [local_costmap.local_costmap]: Activating
+[controller_server-12] [INFO] [1793155308.646601361] [local_costmap.local_costmap]: Checking transform
+[controller_server-12] [INFO] [1793155308.646686507] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Could not find a connection between 'odom' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[controller_server-12] [INFO] [1793155309.146793464] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Could not find a connection between 'odom' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[controller_server-12] [INFO] [1793155309.646752374] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Could not find a connection between 'odom' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf:L141]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[controller_server-12] [INFO] [1793155310.146744565] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Could not find a connection between 'odom' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[controller_server-12] [INFO] [1793155310.646746381] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Could not find a connection between 'odom' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[controller_server-12] [INFO] [1793155311.146757886] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Could not find a connection between 'odom' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[controller_server-12] [INFO] [1793155311.646755220] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Could not find a connection between 'odom' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[controller_server-12] [INFO] [1793155312.146912642] [local_costmap.local_costmap]: start
+[controller_server-12] [INFO] [1793155312.299655082] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[amcl-10] [INFO] [1793155312.370041119] [amcl]: createLaserObject
+[lifecycle_manager-22] [INFO] [1793155312.411285995] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793155312.411337243] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-13] [INFO] [1793155312.411841346] [smoother_server]: Activating
+[smoother_server-13] [INFO] [1793155312.412051981] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793155312.522170891] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793155312.522271828] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-14] [INFO] [1793155312.522923062] [planner_server]: Activating
+[planner_server-14] [INFO] [1793155312.523362648] [global_costmap.global_costmap]: Activating
+[planner_server-14] [INFO] [1793155312.523388899] [global_costmap.global_costmap]: Checking transform
+[planner_server-14] [INFO] [1793155312.523547160] [global_costmap.global_costmap]: start
+[planner_server-14] [INFO] [1793155312.573723562] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-14] [INFO] [1793155312.577877117] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793155312.687165296] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793155312.687256922] [lifecycle_manager_navigation]: [34m[1mActivating route_server[0m[0m
+[route_server-15] [INFO] [1793155312.687809586] [route_server]: Activating
+[route_server-15] [INFO] [1793155312.688085295] [route_server]: Creating bond (route_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793155312.798135368] [lifecycle_manager_navigation]: Server route_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793155312.798191505] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-16] [INFO] [1793155312.798695662] [behavior_server]: Activating
+[behavior_server-16] [INFO] [1793155312.798777661] [behavior_server]: Activating spin
+[behavior_server-16] [INFO] [1793155312.798791531] [behavior_server]: Activating backup
+[behavior_server-16] [INFO] [1793155312.798800476] [behavior_server]: Activating drive_on_heading
+[behavior_server-16] [INFO] [1793155312.798808863] [behavior_server]: Activating wait
+[behavior_server-16] [INFO] [1793155312.798816371] [behavior_server]: Activating assisted_teleop
+[behavior_server-16] [INFO] [1793155312.798829555] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793155312.909839894] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793155312.909896538] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-19] [INFO] [1793155312.910397649] [velocity_smoother]: Activating
+[velocity_smoother-19] [INFO] [1793155312.910456072] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793155313.021832233] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-22] [INFO] [1793155313.021883379] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-20] [INFO] [1793155313.022291118] [collision_monitor]: Activating
+[collision_monitor-20] [INFO] [1793155313.022494913] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793155313.133461487] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-22] [INFO] [1793155313.133515225] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-17] [INFO] [1793155313.133985167] [bt_navigator]: Activating
+[bt_navigator-17] [INFO] [1793155313.255597610] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793155313.366274424] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-22] [INFO] [1793155313.366344032] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-18] [INFO] [1793155313.366932726] [waypoint_follower]: Activating
+[waypoint_follower-18] [INFO] [1793155313.366991580] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793155313.479534155] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-22] [INFO] [1793155313.479588312] [lifecycle_manager_navigation]: [34m[1mActivating docking_server[0m[0m
+[opennav_docking-21] [INFO] [1793155313.480023013] [docking_server]: Activating docking_server
+[opennav_docking-21] [INFO] [1793155313.496132969] [docking_server]: Creating bond (docking_server) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793155313.607147766] [lifecycle_manager_navigation]: Server docking_server connected with bond.
+[lifecycle_manager-22] [INFO] [1793155313.607215864] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-22] [INFO] [1793155313.607225917] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[amcl-10] [WARN] [1793155314.169762120] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[amcl-10] [WARN] [1793155316.170683974] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[amcl-10] [WARN] [1793155318.172758443] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [result_collector-23]: process started with pid [882]
+[amcl-10] [WARN] [1793155320.372528240] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[result_collector-23] [INFO] [1793155320.545656402] [result_collector]: case=01_nominal_crossing start=[-4.0, 0.0, 0.0] goal=[4.0, 0.0, 0.0] timeout=120.0s
+[amcl-10] [WARN] [1793155322.376227634] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[amcl-10] [INFO] [1793155323.254233538] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155323.254401632] [amcl]: Setting pose (11.086000): -4.000 0.000 0.000
+[amcl-10] [INFO] [1793155323.668090168] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155323.668152340] [amcl]: Setting pose (11.500000): -4.000 0.000 -0.000
+[amcl-10] [INFO] [1793155324.169156685] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155324.169357806] [amcl]: Setting pose (12.001000): -4.000 0.000 0.000
+[amcl-10] [INFO] [1793155324.673605374] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155324.673749240] [amcl]: Setting pose (12.501000): -4.000 0.000 0.000
+[amcl-10] [INFO] [1793155325.175037373] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155325.175187742] [amcl]: Setting pose (13.001000): -4.000 0.000 0.000
+[amcl-10] [INFO] [1793155325.674784830] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155325.674910806] [amcl]: Setting pose (13.501000): -4.000 0.000 0.000
+[result_collector-23] [INFO] [1793155325.675848767] [result_collector]: Sending NavigateToPose goal
+[bt_navigator-17] [INFO] [1793155325.677430664] [bt_navigator]: Begin navigating from current location (-4.00, 0.00) to (4.00, 0.00)
+[result_collector-23] [INFO] [1793155325.678447800] [result_collector]: Goal accepted: [254  82 196 177 204 167  71  34 166 138  39 224  89  51 224 248]
+[result_collector-23] [INFO] [1793155325.681182260] [result_collector]: distance_remaining=0.000 recoveries=0
+[controller_server-12] [INFO] [1793155325.700233300] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-12] [WARN] [1793155325.700323513] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-12] [WARN] [1793155325.700337709] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[parameter_bridge-5] [INFO] [1793155325.782288834] [turtlebot3_bridge]: Passing message from ROS geometry_msgs/msg/TwistStamped to Gazebo gz.msgs.Twist (showing msg only once per type)
+[amcl-10] [INFO] [1793155326.174707307] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155326.174804070] [amcl]: Setting pose (14.001000): -4.000 0.000 0.000
+[amcl-10] [INFO] [1793155326.674505937] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155326.674565104] [amcl]: Setting pose (14.500000): -3.958 -0.000 -0.000
+[controller_server-12] [INFO] [1793155326.767803358] [controller_server]: Passing new path to controller.
+[amcl-10] [INFO] [1793155327.176498552] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155327.176591343] [amcl]: Setting pose (15.000000): -3.957 -0.000 -0.000
+[amcl-10] [INFO] [1793155327.676505414] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155327.676615052] [amcl]: Setting pose (15.500000): -3.959 -0.000 -0.000
+[result_collector-23] [INFO] [1793155327.689617425] [result_collector]: distance_remaining=7.625 recoveries=0
+[controller_server-12] [INFO] [1793155327.767818543] [controller_server]: Passing new path to controller.
+[amcl-10] [INFO] [1793155328.176283212] [amcl]: initialPoseReceived
+[amcl-10] [INFO] [1793155328.176342797] [amcl]: Setting pose (16.000000): -3.958 -0.000 -0.000
+[controller_server-12] [INFO] [1793155328.834464322] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155329.699434776] [result_collector]: distance_remaining=7.200 recoveries=0
+[controller_server-12] [INFO] [1793155329.834443527] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155330.834443410] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155331.709993065] [result_collector]: distance_remaining=6.775 recoveries=0
+[controller_server-12] [INFO] [1793155331.901113608] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155332.901133234] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155333.709971033] [result_collector]: distance_remaining=6.350 recoveries=0
+[controller_server-12] [INFO] [1793155333.967761528] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155334.967814764] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155335.719516165] [result_collector]: distance_remaining=5.950 recoveries=0
+[controller_server-12] [INFO] [1793155336.034403761] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155337.034406385] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155337.729310666] [result_collector]: distance_remaining=5.525 recoveries=0
+[controller_server-12] [INFO] [1793155338.034416354] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155339.101191492] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155339.729554739] [result_collector]: distance_remaining=5.100 recoveries=0
+[controller_server-12] [INFO] [1793155340.101091718] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155341.101097963] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155341.739348007] [result_collector]: distance_remaining=4.675 recoveries=0
+[controller_server-12] [INFO] [1793155342.167762423] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155343.167791788] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155343.749111024] [result_collector]: distance_remaining=4.250 recoveries=0
+[controller_server-12] [INFO] [1793155344.167762265] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155345.234436008] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155345.749226099] [result_collector]: distance_remaining=3.825 recoveries=0
+[controller_server-12] [INFO] [1793155346.234436106] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155347.234451591] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155347.759341762] [result_collector]: distance_remaining=3.425 recoveries=0
+[controller_server-12] [INFO] [1793155348.301111700] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155349.301133354] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155349.769849060] [result_collector]: distance_remaining=3.000 recoveries=0
+[controller_server-12] [INFO] [1793155350.301123988] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155351.367736933] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155351.779585348] [result_collector]: distance_remaining=2.575 recoveries=0
+[controller_server-12] [INFO] [1793155352.367741925] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155353.367825901] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155353.779660561] [result_collector]: distance_remaining=2.150 recoveries=0
+[controller_server-12] [INFO] [1793155354.434446598] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155355.434459080] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155355.780341295] [result_collector]: distance_remaining=1.725 recoveries=0
+[controller_server-12] [INFO] [1793155356.434477058] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155357.501141626] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155357.789182811] [result_collector]: distance_remaining=1.325 recoveries=0
+[controller_server-12] [INFO] [1793155358.501152936] [controller_server]: Passing new path to controller.
+[gazebo-1] NodeShared::Publish() Error: Interrupted system call
+[controller_server-12] [INFO] [1793155359.567780744] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155359.799437028] [result_collector]: distance_remaining=0.900 recoveries=0
+[controller_server-12] [INFO] [1793155360.567732390] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155361.567794901] [controller_server]: Passing new path to controller.
+[result_collector-23] [INFO] [1793155361.809339966] [result_collector]: distance_remaining=0.500 recoveries=0
+[controller_server-12] [INFO] [1793155362.634454583] [controller_server]: Passing new path to controller.
+[controller_server-12] [INFO] [1793155363.434505797] [controller_server]: Reached the goal!
+[bt_navigator-17] [INFO] [1793155363.458264674] [bt_navigator]: Goal succeeded
+[result_collector-23] [INFO] [1793155363.460505584] [result_collector]: TRACE_RESULT {"case_id": "01_nominal_crossing", "success": true, "navigation_success": true, "collision_free": true, "status": "SUCCEEDED", "error_code": 0, "error_message": "", "start": [-4.0, 0.0, 0.0], "goal": [4.0, 0.0, 0.0], "navigation_duration_sec": 37.784, "wall_duration_sec": 42.934, "path_length_m": 7.7538, "min_scan_m": 0.3398, "min_robot_obstacle_distance_m": 0.2711, "odom_samples": 2013, "amcl_samples": 11, "scan_samples": 202, "stop_samples": 0, "robot_contact_samples": 0, "first_contact_wall_time_sec": null, "max_contact_depth_m": 0.0, "contact_pairs": [], "goal_rejections_before_acceptance": 0, "localization_mode": "known_start_plus_gazebo_odom", "final_odom_relative_xy": [7.7538, 0.0066], "final_localized_xy": [3.7538, 0.0066], "final_goal_distance_m": 0.2463}
+[INFO] [result_collector-23]: process has finished cleanly [pid 882]
+[opennav_docking-21] [INFO] [1793155366.811556870] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[opennav_docking-21] [INFO] [1793155366.811719709] [docking_server]: Running Nav2 LifecycleNode rcl preshutdown (docking_server)
+[controller_server-12] [INFO] [1793155366.811571729] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-12] [INFO] [1793155366.811704653] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[waypoint_follower-18] [INFO] [1793155366.811572135] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-17] [INFO] [1793155366.811577903] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-17] [INFO] [1793155366.811690843] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-17] [INFO] [1793155366.811762638] [bt_navigator]: Deactivating
+[bt_navigator-17] [INFO] [1793155366.811796994] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[route_server-15] [INFO] [1793155366.811609125] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[route_server-15] [INFO] [1793155366.811781335] [route_server]: Running Nav2 LifecycleNode rcl preshutdown (route_server)
+[behavior_server-16] [INFO] [1793155366.811586694] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-16] [INFO] [1793155366.811727923] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[controller_server-12] [INFO] [1793155366.811796219] [controller_server]: Deactivating
+[controller_server-12] [INFO] [1793155366.811909269] [local_costmap.local_costmap]: Deactivating
+[velocity_smoother-19] [INFO] [1793155366.811639629] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-19] [INFO] [1793155366.811736165] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-19] [INFO] [1793155366.811786693] [velocity_smoother]: Deactivating
+[velocity_smoother-19] [INFO] [1793155366.811810801] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[planner_server-14] [INFO] [1793155366.811656615] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-14] [INFO] [1793155366.811760616] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-14] [INFO] [1793155366.811893116] [planner_server]: Deactivating
+[planner_server-14] [INFO] [1793155366.811923113] [global_costmap.global_costmap]: Deactivating
+[lifecycle_manager-11] [INFO] [1793155366.811703432] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-11] [INFO] [1793155366.811781897] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[lifecycle_manager-11] [INFO] [1793155366.811870454] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[smoother_server-13] [INFO] [1793155366.811712087] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[smoother_server-13] [INFO] [1793155366.811879297] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[map_server-9] [INFO] [1793155366.811784418] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-9] [INFO] [1793155366.811933876] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[lifecycle_manager-22] [INFO] [1793155366.811730271] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-22] [INFO] [1793155366.811971468] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[waypoint_follower-18] [INFO] [1793155366.811830922] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[waypoint_follower-18] [INFO] [1793155366.811905847] [waypoint_follower]: Deactivating
+[waypoint_follower-18] [INFO] [1793155366.811930199] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[behavior_server-16] [INFO] [1793155366.811904603] [behavior_server]: Deactivating
+[behavior_server-16] [INFO] [1793155366.811956791] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[route_server-15] [INFO] [1793155366.811956658] [route_server]: Deactivating
+[route_server-15] [INFO] [1793155366.812057007] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[opennav_docking-21] [INFO] [1793155366.811992852] [docking_server]: Deactivating docking_server
+[amcl-10] [INFO] [1793155366.811979868] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-10] [INFO] [1793155366.812107347] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-10] [INFO] [1793155366.812416279] [amcl]: Deactivating
+[amcl-10] [INFO] [1793155366.812463757] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[lifecycle_manager-22] [INFO] [1793155366.812016923] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[static_transform_publisher-3] [INFO] [1793155366.812025495] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-9] [INFO] [1793155366.812077152] [map_server]: Deactivating
+[map_server-9] [INFO] [1793155366.812098186] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[smoother_server-13] [INFO] [1793155366.812234594] [smoother_server]: Deactivating
+[smoother_server-13] [INFO] [1793155366.812305608] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[parameter_bridge-7] [INFO] [1793155366.812302572] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1793155366.812347542] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-6] [INFO] [1793155366.812387961] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-20] [INFO] [1793155366.814712151] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-20] [INFO] [1793155366.814829264] [collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[parameter_bridge-5] [INFO] [1793155366.814717004] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[collision_monitor-20] [INFO] [1793155366.815081735] [collision_monitor]: Deactivating
+[collision_monitor-20] [INFO] [1793155366.815156094] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[velocity_smoother-19] [INFO] [1793155366.822258136] [velocity_smoother]: Cleaning up
+[velocity_smoother-19] [INFO] [1793155366.822302867] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[waypoint_follower-18] [INFO] [1793155366.822279246] [waypoint_follower]: Cleaning up
+[bt_navigator-17] [INFO] [1793155366.822546418] [bt_navigator]: Cleaning up
+[amcl-10] [INFO] [1793155366.822841358] [amcl]: Cleaning up
+[map_server-9] [INFO] [1793155366.823308757] [map_server]: Cleaning up
+[map_server-9] [INFO] [1793155366.823352041] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[smoother_server-13] [INFO] [1793155366.824491965] [smoother_server]: Cleaning up
+[route_server-15] [INFO] [1793155366.824877050] [route_server]: Cleaning up
+[behavior_server-16] [INFO] [1793155366.825789514] [behavior_server]: Cleaning up
+[collision_monitor-20] [INFO] [1793155366.826077621] [collision_monitor]: Cleaning up
+[collision_monitor-20] [INFO] [1793155366.826119931] [collision_monitor]: [PolygonStop]: Destroying Circle
+[collision_monitor-20] [INFO] [1793155366.826130668] [collision_monitor]: [PolygonStop]: Destroying Polygon
+[collision_monitor-20] [INFO] [1793155366.826184188] [collision_monitor]: [PolygonSlow]: Destroying Polygon
+[collision_monitor-20] [INFO] [1793155366.826210433] [collision_monitor]: [FootprintApproach]: Destroying Polygon
+[collision_monitor-20] [INFO] [1793155366.826227753] [collision_monitor]: [scan]: Destroying Scan
+[velocity_smoother-19] [INFO] [1793155366.831201018] [velocity_smoother]: Destroying
+[behavior_server-16] [INFO] [1793155366.831825634] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[collision_monitor-20] [INFO] [1793155366.834445247] [collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[map_server-9] [INFO] [1793155366.843391608] [map_server]: Destroying
+[opennav_docking-21] [INFO] [1793155366.853477225] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[amcl-10] [INFO] [1793155366.854787441] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[smoother_server-13] [INFO] [1793155366.854806348] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[route_server-15] [INFO] [1793155366.858735826] [route_server]: Destroying bond (route_server) to lifecycle manager.
+[amcl-10] [INFO] [1793155366.859658825] [amcl]: Destroying
+[collision_monitor-20] [INFO] [1793155366.860247227] [collision_monitor]: Destroying
+[lifecycle_manager-11] [INFO] [1793155366.862510074] [lifecycle_manager_localization]: Destroying lifecycle_manager_localization
+[smoother_server-13] [INFO] [1793155366.863535624] [smoother_server]: Destroying
+[opennav_docking-21] [INFO] [1793155366.864242332] [docking_server]: Cleaning up docking_server
+[waypoint_follower-18] [INFO] [1793155366.864886878] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[waypoint_follower-18] [INFO] [1793155366.865765218] [waypoint_follower]: Destroying
+[route_server-15] [INFO] [1793155366.874617044] [route_server]: Destroying
+[opennav_docking-21] [INFO] [1793155366.895790120] [docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[controller_server-12] [INFO] [1793155366.897367768] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-12] [INFO] [1793155366.907934838] [controller_server]: Cleaning up
+[controller_server-12] [INFO] [1793155366.908544888] [local_costmap.local_costmap]: Cleaning up
+[behavior_server-16] [INFO] [1793155366.909703892] [behavior_server]: Destroying
+[opennav_docking-21] [INFO] [1793155366.910478117] [docking_server]: Destroying
+[controller_server-12] [INFO] [1793155366.935932702] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-12] [INFO] [1793155366.939365692] [local_costmap.local_costmap]: Destroying
+[controller_server-12] [INFO] [1793155366.946722683] [controller_server]: Destroying
+[bt_navigator-17] [INFO] [1793155366.954056615] [bt_navigator]: Completed Cleaning up
+[bt_navigator-17] [INFO] [1793155366.954123409] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [parameter_bridge-7]: process has finished cleanly [pid 436]
+[bt_navigator-17] [INFO] [1793155366.961436909] [bt_navigator]: Destroying
+[INFO] [static_transform_publisher-3]: process has finished cleanly [pid 432]
+[INFO] [parameter_bridge-5]: process has finished cleanly [pid 434]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 430]
+[INFO] [velocity_smoother-19]: process has finished cleanly [pid 448]
+[INFO] [parameter_bridge-6]: process has finished cleanly [pid 435]
+[lifecycle_manager-22] [INFO] [1793155366.992997639] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[INFO] [lifecycle_manager-11]: process has finished cleanly [pid 440]
+[INFO] [waypoint_follower-18]: process has finished cleanly [pid 447]
+[INFO] [map_server-9]: process has finished cleanly [pid 438]
+[INFO] [amcl-10]: process has finished cleanly [pid 439]
+[INFO] [smoother_server-13]: process has finished cleanly [pid 442]
+[INFO] [collision_monitor-20]: process has finished cleanly [pid 449]
+[INFO] [route_server-15]: process has finished cleanly [pid 444]
+[planner_server-14] [INFO] [1793155367.023948339] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-14] [INFO] [1793155367.024014776] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-14] [INFO] [1793155367.034264963] [planner_server]: Cleaning up
+[INFO] [behavior_server-16]: process has finished cleanly [pid 445]
+[planner_server-14] [INFO] [1793155367.037789034] [global_costmap.global_costmap]: Cleaning up
+[INFO] [opennav_docking-21]: process has finished cleanly [pid 450]
+[planner_server-14] [INFO] [1793155367.040382966] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-14] [INFO] [1793155367.040556785] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[planner_server-14] [INFO] [1793155367.043741724] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-14] [INFO] [1793155367.045888457] [global_costmap.global_costmap]: Destroying
+[planner_server-14] [INFO] [1793155367.049719931] [planner_server]: Destroying
+[INFO] [moving_obstacle-8]: process has finished cleanly [pid 437]
+[INFO] [controller_server-12]: process has finished cleanly [pid 441]
+[INFO] [bt_navigator-17]: process has finished cleanly [pid 446]
+[INFO] [lifecycle_manager-22]: process has finished cleanly [pid 451]
+[INFO] [planner_server-14]: process has finished cleanly [pid 443]

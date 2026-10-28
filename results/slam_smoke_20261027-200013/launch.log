@@ -1,0 +1,41 @@
+[INFO] [launch]: All log files can be found below /home/xxingxxing/.ros/log/2026-10-27-20-00-14-734079-LAPTOP-CBFE7JJF-8687
+[INFO] [launch]: Default logging verbosity is set to INFO
+urdf_file_name : turtlebot3_burger.urdf
+urdf_file_name : turtlebot3_burger.urdf
+[INFO] [gazebo-1]: process started with pid [8709]
+[INFO] [robot_state_publisher-2]: process started with pid [8710]
+[INFO] [create-3]: process started with pid [8712]
+[INFO] [parameter_bridge-4]: process started with pid [8713]
+[robot_state_publisher-2] [INFO] [1793102415.142457027] [robot_state_publisher]: Robot initialized
+[create-3] [INFO] [1793102415.153624149] [spawn_turtlebot3]: Requesting list of world names.
+[create-3] [INFO] [1793102415.704539971] [spawn_turtlebot3]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 8712]
+[parameter_bridge-4] [INFO] [1793102416.170389036] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [clock (gz.msgs.Clock) -> clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1793102416.172386496] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [joint_states (gz.msgs.Model) -> joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1793102416.175137095] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [odom (gz.msgs.Odometry) -> odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1793102416.177442840] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [tf (gz.msgs.Pose_V) -> tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1793102416.179400433] [turtlebot3_bridge]: Creating ROS->GZ Bridge: [cmd_vel (geometry_msgs/msg/TwistStamped) -> cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1793102416.180487155] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [imu (gz.msgs.IMU) -> imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1793102416.181164060] [turtlebot3_bridge]: Creating GZ->ROS Bridge: [scan (gz.msgs.LaserScan) -> scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf:L141]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[INFO] [async_slam_toolbox_node-5]: process started with pid [8919]
+[async_slam_toolbox_node-5] [INFO] [1793102419.400258675] [slam_toolbox]: Node using stack size 40000000
+[async_slam_toolbox_node-5] [INFO] [1793102419.785596177] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-5] [INFO] [1793102419.814849174] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-5] [INFO] [1793102419.815116208] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-5] [INFO] [1793102419.840887748] [slam_toolbox]: Activating
+[async_slam_toolbox_node-5] Info: clipped range threshold to be within minimum and maximum range!
+[async_slam_toolbox_node-5] [WARN] [1793102419.952065549] [slam_toolbox]: maximum laser range setting (20.0 m) exceeds the capabilities of the used Lidar (3.5 m)
+[async_slam_toolbox_node-5] Registering sensor: [Custom Described Lidar]
+[parameter_bridge-4] [INFO] [1793102422.916529941] [turtlebot3_bridge]: Passing message from ROS geometry_msgs/msg/TwistStamped to Gazebo gz.msgs.Twist (showing msg only once per type)
+[async_slam_toolbox_node-5] [INFO] [1793102432.910796833] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1793102432.910803890] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-4] [INFO] [1793102432.910817467] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[async_slam_toolbox_node-5] Unregistering sensor: Custom Described Lidar
+[INFO] [gazebo-1]: process has finished cleanly [pid 8709]
+[INFO] [launch]: process[gazebo-1] was required: shutting down launched system
+[INFO] [async_slam_toolbox_node-5]: sending signal 'SIGINT' to process[async_slam_toolbox_node-5]
+[INFO] [parameter_bridge-4]: process has finished cleanly [pid 8713]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 8710]
+[INFO] [async_slam_toolbox_node-5]: process has finished cleanly [pid 8919]

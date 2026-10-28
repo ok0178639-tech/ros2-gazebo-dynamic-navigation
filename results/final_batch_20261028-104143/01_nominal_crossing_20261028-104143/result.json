@@ -1,0 +1,43 @@
+{
+  "case_id": "01_nominal_crossing",
+  "success": true,
+  "navigation_success": true,
+  "collision_free": true,
+  "status": "SUCCEEDED",
+  "error_code": 0,
+  "error_message": "",
+  "start": [
+    -4.0,
+    0.0,
+    0.0
+  ],
+  "goal": [
+    4.0,
+    0.0,
+    0.0
+  ],
+  "navigation_duration_sec": 37.784,
+  "wall_duration_sec": 42.934,
+  "path_length_m": 7.7538,
+  "min_scan_m": 0.3398,
+  "min_robot_obstacle_distance_m": 0.2711,
+  "odom_samples": 2013,
+  "amcl_samples": 11,
+  "scan_samples": 202,
+  "stop_samples": 0,
+  "robot_contact_samples": 0,
+  "first_contact_wall_time_sec": null,
+  "max_contact_depth_m": 0.0,
+  "contact_pairs": [],
+  "goal_rejections_before_acceptance": 0,
+  "localization_mode": "known_start_plus_gazebo_odom",
+  "final_odom_relative_xy": [
+    7.7538,
+    0.0066
+  ],
+  "final_localized_xy": [
+    3.7538,
+    0.0066
+  ],
+  "final_goal_distance_m": 0.2463
+}

@@ -1,0 +1,43 @@
+{
+  "case_id": "06_long_occupancy",
+  "success": true,
+  "navigation_success": true,
+  "collision_free": true,
+  "status": "SUCCEEDED",
+  "error_code": 0,
+  "error_message": "",
+  "start": [
+    -4.0,
+    0.0,
+    0.0
+  ],
+  "goal": [
+    4.0,
+    0.0,
+    0.0
+  ],
+  "navigation_duration_sec": 39.453,
+  "wall_duration_sec": 44.767,
+  "path_length_m": 7.751,
+  "min_scan_m": 0.2525,
+  "min_robot_obstacle_distance_m": 0.1999,
+  "odom_samples": 2099,
+  "amcl_samples": 12,
+  "scan_samples": 210,
+  "stop_samples": 0,
+  "robot_contact_samples": 0,
+  "first_contact_wall_time_sec": null,
+  "max_contact_depth_m": 0.0,
+  "contact_pairs": [],
+  "goal_rejections_before_acceptance": 0,
+  "localization_mode": "known_start_plus_gazebo_odom",
+  "final_odom_relative_xy": [
+    7.751,
+    0.0051
+  ],
+  "final_localized_xy": [
+    3.751,
+    0.0051
+  ],
+  "final_goal_distance_m": 0.249
+}

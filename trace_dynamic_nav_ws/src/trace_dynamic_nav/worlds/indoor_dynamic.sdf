@@ -1,0 +1,92 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="trace_indoor">
+    <physics name="default_physics" type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision"><geometry><box><size>12 8 0.10</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>12 8 0.10</size></box></geometry>
+          <material><ambient>0.72 0.72 0.72 1</ambient><diffuse>0.72 0.72 0.72 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="north_wall"><static>true</static><pose>0 3.9 0.5 0 0 0</pose><link name="link">
+      <collision name="collision"><geometry><box><size>12 0.2 1</size></box></geometry></collision>
+      <visual name="visual"><geometry><box><size>12 0.2 1</size></box></geometry><material><ambient>0.3 0.35 0.4 1</ambient><diffuse>0.3 0.35 0.4 1</diffuse></material></visual>
+    </link></model>
+    <model name="south_wall"><static>true</static><pose>0 -3.9 0.5 0 0 0</pose><link name="link">
+      <collision name="collision"><geometry><box><size>12 0.2 1</size></box></geometry></collision>
+      <visual name="visual"><geometry><box><size>12 0.2 1</size></box></geometry><material><ambient>0.3 0.35 0.4 1</ambient><diffuse>0.3 0.35 0.4 1</diffuse></material></visual>
+    </link></model>
+    <model name="east_wall"><static>true</static><pose>5.9 0 0.5 0 0 0</pose><link name="link">
+      <collision name="collision"><geometry><box><size>0.2 8 1</size></box></geometry></collision>
+      <visual name="visual"><geometry><box><size>0.2 8 1</size></box></geometry><material><ambient>0.3 0.35 0.4 1</ambient><diffuse>0.3 0.35 0.4 1</diffuse></material></visual>
+    </link></model>
+    <model name="west_wall"><static>true</static><pose>-5.9 0 0.5 0 0 0</pose><link name="link">
+      <collision name="collision"><geometry><box><size>0.2 8 1</size></box></geometry></collision>
+      <visual name="visual"><geometry><box><size>0.2 8 1</size></box></geometry><material><ambient>0.3 0.35 0.4 1</ambient><diffuse>0.3 0.35 0.4 1</diffuse></material></visual>
+    </link></model>
+
+    <!-- Two wall blocks meet the outer walls and form the only 1.4 m passage. -->
+    <model name="corridor_north"><static>true</static><pose>0 2.25 0.5 0 0 0</pose><link name="link">
+      <collision name="collision"><geometry><box><size>3.2 3.1 1</size></box></geometry></collision>
+      <visual name="visual"><geometry><box><size>3.2 3.1 1</size></box></geometry><material><ambient>0.55 0.35 0.18 1</ambient><diffuse>0.55 0.35 0.18 1</diffuse></material></visual>
+    </link></model>
+    <model name="corridor_south"><static>true</static><pose>0 -2.25 0.5 0 0 0</pose><link name="link">
+      <collision name="collision"><geometry><box><size>3.2 3.1 1</size></box></geometry></collision>
+      <visual name="visual"><geometry><box><size>3.2 3.1 1</size></box></geometry><material><ambient>0.55 0.35 0.18 1</ambient><diffuse>0.55 0.35 0.18 1</diffuse></material></visual>
+    </link></model>
+
+    <model name="west_pillar"><static>true</static><pose>-3.3 2.0 0.5 0 0 0</pose><link name="link">
+      <collision name="collision"><geometry><cylinder><radius>0.45</radius><length>1</length></cylinder></geometry></collision>
+      <visual name="visual"><geometry><cylinder><radius>0.45</radius><length>1</length></cylinder></geometry><material><ambient>0.25 0.45 0.55 1</ambient><diffuse>0.25 0.45 0.55 1</diffuse></material></visual>
+    </link></model>
+    <model name="east_pillar"><static>true</static><pose>3.3 -2.0 0.5 0 0 0</pose><link name="link">
+      <collision name="collision"><geometry><cylinder><radius>0.45</radius><length>1</length></cylinder></geometry></collision>
+      <visual name="visual"><geometry><cylinder><radius>0.45</radius><length>1</length></cylinder></geometry><material><ambient>0.25 0.45 0.55 1</ambient><diffuse>0.25 0.45 0.55 1</diffuse></material></visual>
+    </link></model>
+
+    <model name="moving_obstacle">
+      <static>true</static>
+      <pose>5.0 3.3 0.30 0 0 0</pose>
+      <link name="body">
+        <collision name="collision"><geometry><box><size>0.40 0.40 0.60</size></box></geometry></collision>
+        <visual name="visual">
+          <geometry><box><size>0.40 0.40 0.60</size></box></geometry>
+          <material><ambient>0.9 0.1 0.1 1</ambient><diffuse>0.9 0.1 0.1 1</diffuse><emissive>0.15 0 0 1</emissive></material>
+        </visual>
+        <sensor name="robot_contact_sensor" type="contact">
+          <contact>
+            <collision>collision</collision>
+            <topic>/moving_obstacle/contacts</topic>
+          </contact>
+          <always_on>true</always_on>
+          <update_rate>100</update_rate>
+        </sensor>
+      </link>
+    </model>
+  </world>
+</sdf>
+

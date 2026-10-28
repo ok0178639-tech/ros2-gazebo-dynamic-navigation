@@ -1,0 +1,57 @@
+cases:
+  01_nominal_crossing:
+    start: [-4.0, 0.0, 0.0]
+    goal: [4.0, 0.0, 0.0]
+    timeout_sec: 120.0
+    obstacle: {enabled: true, center: [0.0, 0.0], amplitude: [0.0, 0.55], period: 6.0, delay: 4.0, phase: 0.0}
+  02_static_control:
+    start: [-4.0, 0.0, 0.0]
+    goal: [4.0, 0.0, 0.0]
+    timeout_sec: 100.0
+    obstacle: {enabled: false, center: [5.0, 3.3], amplitude: [0.0, 0.0], period: 6.0, delay: 0.0, phase: 0.0}
+  03_slow_crossing:
+    start: [-4.0, 0.0, 0.0]
+    goal: [4.0, 0.0, 0.0]
+    timeout_sec: 130.0
+    obstacle: {enabled: true, center: [0.0, 0.0], amplitude: [0.0, 0.55], period: 10.0, delay: 4.0, phase: 0.0}
+  04_fast_crossing:
+    start: [-4.0, 0.0, 0.0]
+    goal: [4.0, 0.0, 0.0]
+    timeout_sec: 130.0
+    obstacle: {enabled: true, center: [0.0, 0.0], amplitude: [0.0, 0.55], period: 3.0, delay: 4.0, phase: 0.0}
+  05_delayed_entry:
+    start: [-4.0, 0.0, 0.0]
+    goal: [4.0, 0.0, 0.0]
+    timeout_sec: 130.0
+    obstacle: {enabled: true, center: [0.0, 0.0], amplitude: [0.0, 0.55], period: 6.0, delay: 18.0, phase: 0.0}
+  06_long_occupancy:
+    start: [-4.0, 0.0, 0.0]
+    goal: [4.0, 0.0, 0.0]
+    timeout_sec: 150.0
+    obstacle: {enabled: true, center: [0.0, 0.0], amplitude: [0.0, 0.55], period: 18.0, delay: 3.0, phase: 1.57079632679}
+  07_reverse_phase:
+    start: [-4.0, 0.0, 0.0]
+    goal: [4.0, 0.0, 0.0]
+    timeout_sec: 130.0
+    obstacle: {enabled: true, center: [0.0, 0.0], amplitude: [0.0, 0.55], period: 6.0, delay: 4.0, phase: 3.14159265359}
+  08_offset_crossing:
+    start: [-4.0, 0.0, 0.0]
+    goal: [4.0, 0.0, 0.0]
+    timeout_sec: 130.0
+    obstacle: {enabled: true, center: [0.45, 0.0], amplitude: [0.0, 0.55], period: 6.0, delay: 4.0, phase: 0.0}
+  09_return_trip:
+    start: [4.0, 0.0, 3.14159265359]
+    goal: [-4.0, 0.0, 3.14159265359]
+    timeout_sec: 130.0
+    obstacle: {enabled: true, center: [0.0, 0.0], amplitude: [0.0, 0.55], period: 6.0, delay: 4.0, phase: 0.0}
+  10_diagonal_replan:
+    start: [-4.0, -2.4, 0.0]
+    goal: [4.0, 1.0, 0.0]
+    timeout_sec: 150.0
+    obstacle: {enabled: true, center: [0.0, 0.1], amplitude: [0.0, 0.55], period: 5.0, delay: 5.0, phase: 0.0}
+  99_contact_sensor_positive_control:
+    start: [-4.0, 0.0, 0.0]
+    goal: [-4.0, 0.0, 0.0]
+    timeout_sec: 40.0
+    obstacle: {enabled: true, center: [-4.0, 0.0], amplitude: [0.0, 0.0], period: 6.0, delay: 0.0, phase: 0.0}
+

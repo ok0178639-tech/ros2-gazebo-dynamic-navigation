@@ -1,0 +1,11 @@
+﻿case_id,overall_success,navigation_success,collision_free,robot_contact_samples,status,navigation_duration_sec,path_length_m,min_scan_m,scan_clearance_review,min_robot_obstacle_center_distance_m,stop_samples,final_goal_distance_m,result_directory
+01_nominal_crossing,True,True,True,0,SUCCEEDED,37.784,7.7538,0.3398,CLEARANCE_GE_0.18M,0.2711,0,0.2463,01_nominal_crossing_20261028-104143
+02_static_control,True,True,True,0,SUCCEEDED,41.853,7.7505,0.2311,CLEARANCE_GE_0.18M,3.5238,35,0.2496,02_static_control_20261028-104253
+03_slow_crossing,True,True,True,0,SUCCEEDED,38.983,7.753,0.2628,CLEARANCE_GE_0.18M,0.1639,0,0.2471,03_slow_crossing_20261028-104406
+04_fast_crossing,True,True,True,0,SUCCEEDED,38.983,7.7515,0.2621,CLEARANCE_GE_0.18M,0.1144,0,0.2486,04_fast_crossing_20261028-104517
+05_delayed_entry,True,True,True,0,SUCCEEDED,39.063,7.7523,0.2526,CLEARANCE_GE_0.18M,0.0095,0,0.2478,05_delayed_entry_20261028-104628
+06_long_occupancy,True,True,True,0,SUCCEEDED,39.453,7.751,0.2525,CLEARANCE_GE_0.18M,0.1999,0,0.249,06_long_occupancy_20261028-104740
+07_reverse_phase,True,True,True,0,SUCCEEDED,39.063,7.7535,0.2627,CLEARANCE_GE_0.18M,0.174,0,0.2466,07_reverse_phase_20261028-104851
+08_offset_crossing,True,True,True,0,SUCCEEDED,38.983,7.752,0.2571,CLEARANCE_GE_0.18M,0.2282,0,0.2481,08_offset_crossing_20261028-105002
+09_return_trip,True,True,True,0,SUCCEEDED,39.854,7.7743,0.2352,CLEARANCE_GE_0.18M,0.2093,3,0.2489,09_return_trip_20261028-105113
+10_diagonal_replan,True,True,True,0,SUCCEEDED,42.724,8.8351,0.12,MARGINAL_CLEARANCE_REVIEW,0.1298,0,0.2423,10_diagonal_replan_20261028-105224

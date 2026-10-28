@@ -1,0 +1,43 @@
+{
+  "case_id": "02_static_control",
+  "success": true,
+  "navigation_success": true,
+  "collision_free": true,
+  "status": "SUCCEEDED",
+  "error_code": 0,
+  "error_message": "",
+  "start": [
+    -4.0,
+    0.0,
+    0.0
+  ],
+  "goal": [
+    4.0,
+    0.0,
+    0.0
+  ],
+  "navigation_duration_sec": 41.853,
+  "wall_duration_sec": 47.118,
+  "path_length_m": 7.7505,
+  "min_scan_m": 0.2311,
+  "min_robot_obstacle_distance_m": 3.5238,
+  "odom_samples": 2140,
+  "amcl_samples": 8,
+  "scan_samples": 222,
+  "stop_samples": 35,
+  "robot_contact_samples": 0,
+  "first_contact_wall_time_sec": null,
+  "max_contact_depth_m": 0.0,
+  "contact_pairs": [],
+  "goal_rejections_before_acceptance": 0,
+  "localization_mode": "known_start_plus_gazebo_odom",
+  "final_odom_relative_xy": [
+    7.7505,
+    0.0052
+  ],
+  "final_localized_xy": [
+    3.7505,
+    0.0052
+  ],
+  "final_goal_distance_m": 0.2496
+}

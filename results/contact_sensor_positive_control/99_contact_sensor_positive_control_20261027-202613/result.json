@@ -1,0 +1,49 @@
+{
+  "case_id": "99_contact_sensor_positive_control",
+  "success": false,
+  "navigation_success": true,
+  "collision_free": false,
+  "status": "SUCCEEDED",
+  "error_code": 0,
+  "error_message": "Gazebo contact sensor detected 2099 robot contact samples",
+  "start": [
+    -4.0,
+    0.0,
+    0.0
+  ],
+  "goal": [
+    -4.0,
+    0.0,
+    0.0
+  ],
+  "navigation_duration_sec": 0.058,
+  "wall_duration_sec": 5.431,
+  "path_length_m": 0.0,
+  "min_scan_m": 1.6645,
+  "min_robot_obstacle_distance_m": 0.0,
+  "odom_samples": 113,
+  "amcl_samples": 5,
+  "scan_samples": 12,
+  "stop_samples": 0,
+  "robot_contact_samples": 2099,
+  "first_contact_wall_time_sec": 2.698,
+  "max_contact_depth_m": 0.195948,
+  "contact_pairs": [
+    "burger::base_link::base_collision <-> moving_obstacle::body::collision",
+    "burger::base_scan::lidar_sensor_collision <-> moving_obstacle::body::collision",
+    "burger::caster_back_link::collision <-> moving_obstacle::body::collision",
+    "burger::wheel_left_link::wheel_left_collision <-> moving_obstacle::body::collision",
+    "burger::wheel_right_link::wheel_right_collision <-> moving_obstacle::body::collision"
+  ],
+  "goal_rejections_before_acceptance": 0,
+  "localization_mode": "known_start_plus_gazebo_odom",
+  "final_odom_relative_xy": [
+    -0.0,
+    0.0
+  ],
+  "final_localized_xy": [
+    -4.0,
+    0.0
+  ],
+  "final_goal_distance_m": 0.0
+}
